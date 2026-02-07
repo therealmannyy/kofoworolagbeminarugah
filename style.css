@@ -1,0 +1,95 @@
+body{margin:0;font-family:Georgia, serif;color:white;text-align:center;transition:opacity 0.8s ease;overflow-x:hidden;}
+.fade{opacity:0;animation:fadeIn 1s forwards;} 
+@keyframes fadeIn{to{opacity:1;}}
+.centerBox{margin-top:12vh;background:rgba(0,0,0,0.45);padding:30px;border-radius:20px;display:inline-block;transition:transform 0.2s;transform-style:preserve-3d;}
+@media(hover:hover){.centerBox:hover{transform:rotateY(6deg) rotateX(4deg) scale(1.02);}}
+button{padding:10px 20px;border:none;border-radius:10px;background:#ff69b4;color:white;font-size:16px;cursor:pointer;}
+.photo{width:200px;border-radius:20px;margin:20px;}
+.floatingFrame{animation:floatFrame 4s ease-in-out infinite alternate;}
+@keyframes floatFrame{0%{transform:translateY(0);}100%{transform:translateY(-15px);}}
+
+.welcomeBG{background:linear-gradient(135deg,#064d2f,#0b7a4b,#ffb6c1);background-size:400% 400%;animation:bgMove 12s infinite alternate;}
+@keyframes bgMove{0%{background-position:left;}100%{background-position:right;}}
+.glowCard{box-shadow:0 0 40px rgba(255,105,180,0.6),0 0 60px rgba(0,255,180,0.4);}
+.title{color:#a8ffd6;text-shadow:0 0 15px #00ffcc;}
+.romanticText{max-width:400px;margin:auto;line-height:1.6;color:#ffe6f2;}
+.heartbeat{animation:heartbeat 1.5s infinite;}
+@keyframes heartbeat{0%,100%{transform:scale(1);}50%{transform:scale(1.05);}}
+
+.petal{position:fixed;top:-20px;font-size:20px;animation:fall linear forwards;}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0;}}
+.sparkle{position:fixed;color:#8fffd4;animation:sparkleAnim 2s infinite;}
+@keyframes sparkleAnim{0%{opacity:0;}50%{opacity:1;}100%{opacity:0;}}
+.progress{position:fixed;bottom:5px;left:50%;transform:translateX(-50%);font-size:12px;opacity:0.6;}
+/* Background Gradient */
+.welcomeBG {
+    background: linear-gradient(135deg,#064d2f,#0b7a4b,#ffb6c1);
+    background-size: 400% 400%;
+    animation: bgMove 12s infinite alternate;
+}
+@keyframes bgMove {
+    0% { background-position: left; }
+    100% { background-position: right; }
+}
+
+/* Card */
+.centerBox {
+    margin-top:12vh;
+    background: rgba(0,0,0,0.45);
+    padding:30px;
+    border-radius:20px;
+    display:inline-block;
+    transform-style: preserve-3d;
+    max-width: 600px;
+}
+.glowCard {
+    box-shadow: 0 0 40px rgba(255,105,180,0.6),0 0 60px rgba(0,255,180,0.4);
+}
+.heartbeat {
+    animation: heartbeat 1.5s infinite;
+}
+@keyframes heartbeat {
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.05);}
+}
+
+/* Floating Photo Frame */
+.photo { width:200px; border-radius:20px; margin:20px; }
+.floatingFrame { animation: floatFrame 4s ease-in-out infinite alternate; }
+@keyframes floatFrame {0%{transform:translateY(0);}100%{transform:translateY(-15px);}}
+
+/* Romantic Text */
+.romanticText {
+    max-width:450px;
+    margin:auto;
+    line-height:1.6;
+    color:#ffe6f2;
+}
+
+/* Button */
+button {
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    background:#ff69b4;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* Progress */
+.progress {
+    position:fixed;
+    bottom:5px;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:12px;
+    opacity:0.6;
+}
+
+/* 3D tilt on hover (desktop only) */
+@media (hover:hover) {
+    .centerBox:hover {
+        transform: rotateY(6deg) rotateX(4deg) scale(1.02);
+    }
+}

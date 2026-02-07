@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="fade bg3">
+
+<div class="particle-container"></div>
+
+<div class="centerBox">
+<p id="story"></p>
+
+<button onclick="nextPage('page4.html')">Next</button>
+<div class="progress">Page 4 of 4</div>
+</div>
+
+<audio id="music" src="music.mp3" autoplay loop></audio>
+<script src="script.js"></script>
+<script>
+startParticles();
+
+const storyText = `We met in October, almost like two quiet paths crossing again.
+Conversations felt easy and meaningful.
+
+November came with misunderstandings,
+and silence felt heavier than words.
+
+December brought calmness again.
+We spoke, we understood, and warmth returned.
+
+January became softer and lighter.
+We laughed more and understood more.
+
+Now in February, I am grateful I met you, Kofoworola💕.
+You are kind, caring, beautifully unique,
+and your goofy moments make everything brighter.`;
+
+typeStory(storyText, document.getElementById("story"));
+</script>
+</body>
+</html>
